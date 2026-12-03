@@ -16,3 +16,5 @@ Say what you want an opinion on, for example: "Help me form an opinion on how ou
 ## Credit
 
 "The Opinion Shaping Protocol" by The Frontier, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+The HTML page in section 9 of SKILL.md is under the MIT licence (LICENSE-MIT); everything else is under CC BY 4.0 (LICENSE).
